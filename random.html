@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <P>Random password is: <span id="show"></P>
+    <button onclick="generate()">generate password</button>
+    <script>
+function generate(){
+    var 
+    passwordList="abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890!@#$%^&*()_+",
+    password=[]
+    for(i=1;i<=6;i++){
+    var randomNumber=Math.floor(Math.random()*passwordList.length)
+    var randomCharacter=passwordList.charAt(randomNumber)
+    password.push(randomCharacter)
+    }
+    password=password.join("")
+    console.log(password)
+    document.getelementByID("show").
+    innerHTML=password
+}
+    </script>
+</body>
+</html>
